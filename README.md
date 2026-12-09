@@ -203,7 +203,7 @@ A: 可以通过修改配置路径到 iCloud 目录实现团队共享。将应用
 
 ## 技术文章
 
-- [WinSCP 有 Mac 版吗？SFTP 连接迁移教程](docs/articles/winscp-for-mac.md)
+- [WinSCP 有 Mac 版吗？SFTP 连接迁移教程](docs/articles/winscp-for-mac.md) | [English](docs/articles/winscp-for-mac.en.md)
 
 ## 🇺🇸 English Introduction
 

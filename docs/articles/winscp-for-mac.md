@@ -1,5 +1,7 @@
 # WinSCP 有 Mac 版吗？
 
+[English](winscp-for-mac.en.md)
+
 以前在 Windows 上用 WinSCP 给服务器传文件，换到 Mac 后，可以先打开 Windows 上还能用的那条连接，看看选的是什么协议。WinSCP 没有官方 Mac 版。要是旧连接用的是 SFTP，也就是通过 SSH 传文件，在 Mac 上找个支持 SFTP 的客户端，就能继续连接。
 
 ## 先把旧连接的信息记下来
