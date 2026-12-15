@@ -203,6 +203,8 @@ A: 可以通过修改配置路径到 iCloud 目录实现团队共享。将应用
 
 ## 技术文章
 
+- [Mac 上怎么用 RDP 远程桌面？用 DartShell 连接 Windows](docs/articles/mac-rdp-dartshell-connect.md) | [English](docs/articles/mac-rdp-dartshell-connect.en.md)
+
 - [Mac SSH 客户端怎么选？自带终端还是 DartShell？](docs/articles/mac-ssh-terminal-vs-dartshell.md) | [English](docs/articles/mac-ssh-terminal-vs-dartshell.en.md)
 - [MobaXterm 有 Mac 版吗？迁移已保存的会话](docs/articles/macos-mobaxterm.md) | [English](docs/articles/macos-mobaxterm.en.md)
 - [Mac 串口工具怎么选？交换机 Console 连接教程](docs/articles/mac-serial-console.md) | [English](docs/articles/mac-serial-console.en.md)
