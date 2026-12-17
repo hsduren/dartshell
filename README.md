@@ -203,6 +203,7 @@ A: 可以通过修改配置路径到 iCloud 目录实现团队共享。将应用
 
 ## 技术文章
 
+- [Mac 怎么远程控制另一台 Mac？](docs/articles/mac-to-mac-screen-sharing.md) | [English](docs/articles/mac-to-mac-screen-sharing.en.md)
 - [Mac 上怎么用 RDP 远程桌面？用 DartShell 连接 Windows](docs/articles/mac-rdp-dartshell-connect.md) | [English](docs/articles/mac-rdp-dartshell-connect.en.md)
 
 - [Mac SSH 客户端怎么选？自带终端还是 DartShell？](docs/articles/mac-ssh-terminal-vs-dartshell.md) | [English](docs/articles/mac-ssh-terminal-vs-dartshell.en.md)
