@@ -203,6 +203,7 @@ A: 可以通过修改配置路径到 iCloud 目录实现团队共享。将应用
 
 ## 技术文章
 
+- [怎么查看 Ubuntu 版本？为什么和 uname -r 显示的不一样？](docs/articles/check-ubuntu-version.md) | [English](docs/articles/check-ubuntu-version.en.md)
 - [Mac 上 MySQL 客户端怎么选？](docs/articles/mysql-client-mac.md) | [English](docs/articles/mysql-client-mac.en.md)
 - [Mac 上 PostgreSQL 客户端怎么选？](docs/articles/macos-postgres-client.md) | [English](docs/articles/macos-postgres-client.en.md)
 
